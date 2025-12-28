@@ -1,0 +1,21 @@
+setup tailwind css :
+step 1: run the following command:
+npm i -D tailwindcss@3 postcss autoprefixer
+
+step 2:  run the following command:
+npx tailwindcss init -p
+
+step 3: add in tailwindcss.config:
+content: ["*.html"]
+
+step 4: create src/input.css to include:
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+step 5: create src folder in that create input.css file
+include src/input.css file to your html
+
+step 6: run the following command:
+npx tailwindcss -i ./src/input.css -o ./src/output.css --watch
+
